@@ -1,0 +1,3 @@
+# Accessibility
+
+Native numeric controls and buttons support keyboard and touch. Visible labels identify n, k, index and valid bounds; invalid draft gets explicit status and disabled Apply. Every drawer tile has visible letter and chosen/omitted text independent of color. The applied subset catalogue is a native table with caption, headers, highlighted selected row and aria-current. A keyboard-focusable local scroll region prevents the table spilling across narrow viewports. Numeric receipts supply exact count, subset and complement index. No animation, flashing, remote fonts or audio. Browser fixtures cover representative widths and reduced-motion settings, not a formal WCAG certification.
