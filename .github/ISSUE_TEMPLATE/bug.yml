@@ -1,0 +1,16 @@
+name: Subset enumeration or layout discrepancy
+description: Report reproducible deterministic subset behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: subset
+    attributes:
+      label: Synthetic n, k, index and draft/applied state
+    validations:
+      required: true
+  - type: textarea
+    id: values
+    attributes:
+      label: Expected and actual subset or count, browser and viewport
+    validations:
+      required: true
