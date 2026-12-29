@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Combination Cabinet Register — exact subset enumeration</title>
+<meta name="description" content="Explore exact unordered subsets of distinct fictional tiles, lexicographic index and complement.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/combination-cabinet-register/">
+<link rel="stylesheet" href="./style.css"><link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to combination bench</a>
+<header><span>COMBINATION / CABINET REGISTER</span><span>FINITE STUDIES · PLATE 08</span></header>
+<main><section class="intro"><div><p class="label">DISTINCT SPECIMENS / UNORDERED SELECTION</p>
+<h1>Choose the set.<br>Not the order.</h1>
+<p>Explore every k-element subset of n distinct fictional tiles. Index the sorted subsets and inspect the complementary specimens. Exact deterministic counting, not probability or random selection.</p></div>
+<img src="./art/register.svg" alt="Original labeled specimen cabinet drawing" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / SPECIMEN DRAWER</p>
+<div id="drawer" class="drawer" aria-label="Applied selected specimen tiles"></div>
+<p id="applied-receipt" class="receipt"></p><p id="complement"></p>
+<p class="label">DRAFT / SPECIMEN DRAWER</p>
+<div id="draft-drawer" class="drawer" aria-label="Draft selected specimen tiles"></div>
+<p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / LEXICOGRAPHIC CATALOGUE</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable subset catalogue">
+<table><caption>All applied subsets in index order (starting at zero)</caption>
+<thead><tr><th scope="col">Index</th><th scope="col">Subset</th></tr></thead>
+<tbody id="rows"></tbody></table></div></section>
+<aside><p class="label">SUBSET CONTROL / DRAFT</p>
+<label for="n">Distinct specimens (n)</label><input id="n" type="number" min="2" max="8" step="1" value="5">
+<label for="k">Chosen size (k)</label><input id="k" type="number" min="0" max="5" step="1" value="2">
+<label for="index">Subset index <span id="index-limit"></span></label><input id="index" type="number" min="0" max="9" step="1" value="3">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study drawers</h2><div class="presets" id="presets"></div>
+<p>Changing n clamps k to its valid range; altering n or k clamps the index when needed. Invalid typed values cannot apply. The empty and full subsets are both valid.</p>
+</aside></div>
+<section class="notes"><h2>Read the count</h2><p>Reference: <a href="https://dlmf.nist.gov/26.3">NIST DLMF binomial coefficients</a>. Pascal recurrence counts combinations of distinguishable elements without regard to order. The complement contains every omitted element; taking the complement twice returns the original subset.</p></section>
+</main><footer>Independent discrete mathematics · deterministic subsets · no probability or stored data</footer><script type="module" src="./app.mjs"></script></body></html>
